@@ -4,28 +4,219 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Terms of Service – KIeingedruckt</title>
+  <meta name="description" content="Official Terms of Service for the KIeingedruckt desktop creator studio and its TikTok API integration." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./app-icon.png" />
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
-    h1, h2 { color: #111827; }
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --border: #253047;
+      --gold: #ffd23f;
+      --blue: #38bdf8;
+      --text: #eef2ff;
+      --muted: #9aa7c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 14, 20, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 19px;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 210, 63, 0.45);
+      object-fit: cover;
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a { color: var(--muted); }
+    nav a:hover, nav a.active { color: var(--gold); text-decoration: none; }
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      margin: 36px 0 48px;
+    }
+    .doc-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .doc-head img {
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 210, 63, 0.45);
+    }
+    h1 { margin: 0 0 4px; font-size: 28px; }
+    .meta { margin: 0; font-size: 13px; color: var(--muted); }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--gold);
+    }
+    p, li { color: #d6dff2; font-size: 15px; }
+    ul { padding-left: 22px; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
   </style>
 </head>
 <body>
-  <h1>Terms of Service – KIeingedruckt</h1>
-  <p>Last updated: December 16, 2026</p>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <img src="./app-icon.png" alt="KIeingedruckt App Icon" />
+        <span>KIeingedruckt</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html" class="active">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:rechtsfuchss@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>1. Scope of Service</h2>
-  <p>KIeingedruckt is a desktop creator tool used to render vertical short-form educational videos locally and upload them as drafts to authorized creator accounts on TikTok via the official TikTok Content Posting API.</p>
+  <main class="container">
+    <article class="doc-card">
+      <div class="doc-head">
+        <img src="./app-icon.png" alt="KIeingedruckt Logo" />
+        <div>
+          <h1>Terms of Service – KIeingedruckt</h1>
+          <p class="meta">Effective Date: December 16, 2026 · Last Updated: December 17, 2026 · Official Website: <a href="./index.html">KIeingedruckt</a></p>
+        </div>
+      </div>
 
-  <h2>2. User Authorization &amp; Content Responsibility</h2>
-  <p>Users connect their own TikTok account via official TikTok OAuth 2.0 (Login Kit). Users retain full ownership and responsibility for all videos uploaded through KIeingedruckt and must comply with TikTok's Terms of Service and Community Guidelines. Videos are uploaded as drafts to the creator's TikTok inbox for final review before publishing.</p>
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        These Terms of Service ("Terms") govern your access to and use of the <strong>KIeingedruckt</strong> desktop application, local dashboard, and associated website (collectively, the "Service"). By installing, configuring, or connecting a third-party social media account to KIeingedruckt, you agree to be bound by these Terms and our <a href="./privacy.html">Privacy Policy</a>. If you do not agree to these Terms, you must not use the Service.
+      </p>
 
-  <h2>3. Disclaimer</h2>
-  <p>Educational content created with KIeingedruckt does not constitute formal legal or financial advice. The software is provided "as is" without warranties of any kind.</p>
+      <h2>2. Description of the Service</h2>
+      <p>
+        KIeingedruckt is a locally executed desktop creator studio designed to produce vertical 9:16 educational short-form videos and transmit finished video files as drafts to creator-authorized third-party platforms, including TikTok via the official TikTok Login Kit and TikTok Content Posting API.
+      </p>
 
-  <h2>4. Revoking Access</h2>
-  <p>Users may revoke TikTok API access at any time via their TikTok account settings under <em>Security &amp; Permissions &gt; Manage app permissions</em>.</p>
+      <h2>3. Eligibility &amp; Account Authorization</h2>
+      <p>
+        You must be at least 18 years old (or the age of legal majority in your jurisdiction) and hold a valid account on any third-party platform you connect to KIeingedruckt. When connecting your TikTok account via OAuth 2.0 (PKCE), you confirm that you are the authorized owner or legal representative of that account and grant KIeingedruckt only the explicit permissions shown on the TikTok authorization screen (<code>user.info.basic</code> and <code>video.upload</code>).
+      </p>
 
-  <h2>5. Contact</h2>
-  <p>For questions regarding these Terms of Service, contact: <a href="mailto:rechtsfuchss@gmail.com">rechtsfuchss@gmail.com</a>.</p>
+      <h2>4. Third-Party Platform Compliance</h2>
+      <p>
+        Your use of the TikTok integration within KIeingedruckt is also subject to TikTok's Terms of Service, Community Guidelines, and Developer Policies. You agree not to use KIeingedruckt to upload unlawful, infringing, deceptive, harmful, or spam content, or to circumvent any rate limit, privacy rule, or safety control enforced by TikTok or any other platform.
+      </p>
+
+      <h2>5. Content Ownership &amp; Creator Responsibility</h2>
+      <p>
+        You retain 100% ownership of all scripts, audio, visual assets, and rendered videos created with KIeingedruckt. Because videos uploaded via the TikTok <code>video.upload</code> scope are delivered as drafts to your TikTok app inbox, you are solely responsible for reviewing, editing, captioning, and approving every video inside the official TikTok application prior to publication.
+      </p>
+
+      <h2>6. Educational Content Disclaimer</h2>
+      <p>
+        Videos produced with KIeingedruckt covering everyday legal, financial, or consumer topics are intended strictly for general informational and educational purposes. Nothing generated or published through KIeingedruckt constitutes formal legal, tax, or financial advice.
+      </p>
+
+      <h2>7. Acceptable Use &amp; Restrictions</h2>
+      <p>You agree that you will not:</p>
+      <ul>
+        <li>Use the Service to impersonate another individual, brand, or organization;</li>
+        <li>Automate unauthorized bulk interactions, fake engagement, or misleading metadata;</li>
+        <li>Attempt to reverse-engineer, abuse, or bypass third-party API security mechanisms;</li>
+        <li>Share or distribute your personal OAuth tokens or API credentials to unauthorized parties.</li>
+      </ul>
+
+      <h2>8. Revocation &amp; Termination</h2>
+      <p>
+        You may stop using KIeingedruckt and disconnect your TikTok account at any time by deleting your local token file and revoking access in your TikTok app under <em>Settings &amp; Privacy &gt; Security &amp; Permissions &gt; Manage app permissions</em>. We reserve the right to update, suspend, or discontinue any part of the Service at any time without liability.
+      </p>
+
+      <h2>9. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>
+        The Service is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, or uninterrupted availability of third-party APIs. To the maximum extent permitted by applicable law, the operator of KIeingedruckt shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, revenue, or platform access arising out of your use of the Service.
+      </p>
+
+      <h2>10. Changes to These Terms</h2>
+      <p>
+        We may update these Terms from time to time to reflect technical, operational, or legal changes. The updated version will be published on this page with a revised "Last Updated" date. Continued use of KIeingedruckt after changes take effect constitutes acceptance of the revised Terms.
+      </p>
+
+      <h2>11. Governing Law &amp; Contact Information</h2>
+      <p>
+        These Terms are governed by the laws of the Federal Republic of Germany, without regard to conflict-of-law principles. For any questions regarding these Terms of Service, please contact:
+      </p>
+      <p>
+        <strong>KIeingedruckt</strong><br />
+        Email: <a href="mailto:rechtsfuchss@gmail.com">rechtsfuchss@gmail.com</a><br />
+        Website: <a href="https://kleingedruckt.github.io/kieingedruckt/">https://kleingedruckt.github.io/kieingedruckt/</a>
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>&copy; 2026 KIeingedruckt. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./index.html">Back to Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:rechtsfuchss@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

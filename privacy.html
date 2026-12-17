@@ -4,32 +4,235 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy – KIeingedruckt</title>
+  <meta name="description" content="Official Privacy Policy for the KIeingedruckt desktop creator studio and its TikTok OAuth & Content Posting API integration." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./app-icon.png" />
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
-    h1, h2 { color: #111827; }
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --border: #253047;
+      --gold: #ffd23f;
+      --blue: #38bdf8;
+      --text: #eef2ff;
+      --muted: #9aa7c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 14, 20, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 19px;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 210, 63, 0.45);
+      object-fit: cover;
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a { color: var(--muted); }
+    nav a:hover, nav a.active { color: var(--gold); text-decoration: none; }
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      margin: 36px 0 48px;
+    }
+    .doc-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .doc-head img {
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 210, 63, 0.45);
+    }
+    h1 { margin: 0 0 4px; font-size: 28px; }
+    .meta { margin: 0; font-size: 13px; color: var(--muted); }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--gold);
+    }
+    p, li { color: #d6dff2; font-size: 15px; }
+    ul { padding-left: 22px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy – KIeingedruckt</h1>
-  <p>Last updated: December 16, 2026</p>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <img src="./app-icon.png" alt="KIeingedruckt App Icon" />
+        <span>KIeingedruckt</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html" class="active">Privacy Policy</a>
+        <a href="mailto:rechtsfuchss@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>1. Overview</h2>
-  <p>KIeingedruckt respects your privacy. This application runs locally on the creator's desktop computer and only communicates directly with official platform APIs (such as TikTok Open API) when initiated by the user.</p>
+  <main class="container">
+    <article class="doc-card">
+      <div class="doc-head">
+        <img src="./app-icon.png" alt="KIeingedruckt Logo" />
+        <div>
+          <h1>Privacy Policy – KIeingedruckt</h1>
+          <p class="meta">Effective Date: December 16, 2026 · Last Updated: December 17, 2026 · Official Website: <a href="./index.html">KIeingedruckt</a></p>
+        </div>
+      </div>
 
-  <h2>2. Data We Access</h2>
-  <p>When you authorize KIeingedruckt with TikTok Login Kit and Content Posting API, we request only the minimal scopes required:</p>
-  <ul>
-    <li><code>user.info.basic</code>: Used solely to verify the connected TikTok account identity inside the local dashboard.</li>
-    <li><code>video.upload</code>: Used solely to upload locally rendered MP4 videos as drafts into the user's TikTok app inbox.</li>
-  </ul>
+      <h2>1. Introduction &amp; Data Controller</h2>
+      <p>
+        This Privacy Policy explains how <strong>KIeingedruckt</strong> ("we", "our", or "the Application") handles information when you use the KIeingedruckt desktop studio and its official TikTok API integration. KIeingedruckt is architected as a local-first desktop application: we do not operate a centralized user database, tracking server, or advertising network.
+      </p>
+      <p>
+        Data Controller Contact: <a href="mailto:rechtsfuchss@gmail.com">rechtsfuchss@gmail.com</a>
+      </p>
 
-  <h2>3. Data Storage &amp; Sharing</h2>
-  <p>OAuth access and refresh tokens are stored strictly locally on the user's machine with restricted file permissions (<code>0600</code>). We do not operate a central tracking server, do not sell personal data, and do not share TikTok user data with any third parties.</p>
+      <h2>2. Information We Access via TikTok API</h2>
+      <p>
+        When you choose to connect your TikTok account using TikTok Login Kit (OAuth 2.0 with PKCE), KIeingedruckt requests only the minimal scopes required for its core functionality:
+      </p>
+      <ul>
+        <li><strong><code>user.info.basic</code>:</strong> Used solely to obtain your TikTok open identifier and confirm that the intended creator account is connected inside the local desktop dashboard.</li>
+        <li><strong><code>video.upload</code>:</strong> Used solely to upload locally rendered MP4 video files as drafts into your TikTok app inbox when initiated by you.</li>
+      </ul>
+      <p>
+        KIeingedruckt does not collect your TikTok password, private messages, follower lists, browsing history, or analytics data.
+      </p>
 
-  <h2>4. Data Deletion &amp; Revocation</h2>
-  <p>You can delete all stored credentials locally at any time by removing the local token file and revoking access in your TikTok app settings (<em>Settings &amp; Privacy &gt; Security &gt; Manage app permissions</em>).</p>
+      <h2>3. How Information Is Used</h2>
+      <p>Authorized TikTok tokens and video files are processed strictly for the following purposes:</p>
+      <ul>
+        <li>Authenticating API requests directly between your desktop computer and TikTok's official endpoints (<code>open.tiktokapis.com</code>);</li>
+        <li>Refreshing expired OAuth tokens locally so you do not have to re-authenticate on every upload;</li>
+        <li>Uploading user-selected MP4 video files to your TikTok app inbox for manual review and publication.</li>
+      </ul>
 
-  <h2>5. Contact</h2>
-  <p>Controller / Contact: <a href="mailto:rechtsfuchss@gmail.com">rechtsfuchss@gmail.com</a>.</p>
+      <h2>4. Legal Basis for Processing (GDPR)</h2>
+      <p>
+        For users in the European Economic Area (EEA), including Germany, Austria, and Switzerland, all processing is based on your explicit consent when authorizing the TikTok OAuth connection (Art. 6(1)(a) GDPR) and on performing the functionality you requested (Art. 6(1)(b) GDPR).
+      </p>
+
+      <h2>5. Storage, Security &amp; Retention</h2>
+      <p>
+        OAuth access tokens, refresh tokens, and locally rendered media files are stored exclusively on your own desktop computer in your local application directory. Credential files are protected with strict owner-only filesystem permissions (<code>0600</code>). All communication with TikTok APIs uses encrypted HTTPS/TLS connections. Tokens are retained locally only until you revoke access or delete the local token file.
+      </p>
+
+      <h2>6. Data Sharing &amp; Third-Party Services</h2>
+      <p>
+        We do not sell, rent, trade, or share your personal data or TikTok API data with third-party advertisers, data brokers, or external analytics services. Video files and OAuth requests are transmitted directly from your machine to TikTok's official API servers (governed by <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">TikTok's Privacy Policy</a>). This static informational website is hosted on GitHub Pages without tracking cookies or third-party advertising scripts.
+      </p>
+
+      <h2>7. Cookies &amp; Website Analytics</h2>
+      <p>
+        The KIeingedruckt website (<code>kleingedruckt.github.io/kieingedruckt</code>) does not set marketing cookies, does not run third-party tracking pixels, and does not profile visitors.
+      </p>
+
+      <h2>8. Your Rights &amp; Data Deletion</h2>
+      <p>Under the GDPR and applicable privacy laws, you have the right to access, rectify, or delete your personal data and to withdraw consent at any time:</p>
+      <ul>
+        <li><strong>Immediate Local Deletion:</strong> Delete the local <code>credentials/tiktok_token.json</code> file on your computer at any time.</li>
+        <li><strong>Revoke TikTok Access:</strong> Open the TikTok mobile app and go to <em>Settings &amp; Privacy &gt; Security &amp; Permissions &gt; Manage app permissions</em> to revoke KIeingedruckt's access immediately.</li>
+        <li><strong>Contact Request:</strong> Email <a href="mailto:rechtsfuchss@gmail.com">rechtsfuchss@gmail.com</a> for any privacy or deletion request; we will respond without undue delay.</li>
+      </ul>
+
+      <h2>9. Children's Privacy</h2>
+      <p>
+        KIeingedruckt is intended for adult content creators and is not directed to individuals under the age of 18. We do not knowingly collect personal data from children.
+      </p>
+
+      <h2>10. Updates to This Privacy Policy</h2>
+      <p>
+        We may revise this Privacy Policy to reflect changes in our desktop software or applicable legal requirements. Updates will be posted on this page with an updated "Last Updated" date.
+      </p>
+
+      <h2>11. Contact</h2>
+      <p>
+        If you have questions or concerns about this Privacy Policy, please contact:<br />
+        <strong>KIeingedruckt</strong><br />
+        Email: <a href="mailto:rechtsfuchss@gmail.com">rechtsfuchss@gmail.com</a><br />
+        Website: <a href="https://kleingedruckt.github.io/kieingedruckt/">https://kleingedruckt.github.io/kieingedruckt/</a>
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>&copy; 2026 KIeingedruckt. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./index.html">Back to Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:rechtsfuchss@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
